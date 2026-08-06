@@ -1,0 +1,19 @@
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f1f5f9;
+}
+
+.card{
+    border:none;
+    border-radius:16px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.btn{
+    border-radius:10px;
+}
+
+.table{
+    border-radius:12px;
+    overflow:hidden;
+}
